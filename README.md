@@ -1,12 +1,13 @@
-# FreshPrice | Pricing dashboard · Harbor Blue
+## Overview
 
-An interactive single-batch pricing simulator for perishable retail. Choose a product and store, estimate demand at several discounts, project waste, optimize profit against a waste penalty and compare your own discount with the recommendation.
+An AI-powered dynamic pricing and food waste optimization platform that uses LightGBM to forecast customer demand across different discount levels based on historical sales, promotional patterns and weekly seasonality. The optimization engine evaluates predicted demand, available inventory, remaining shelf life and product costs to recommend the optimal discount that balances profitability and food waste reduction. An interactive dashboard enables retailers to simulate pricing scenarios, compare projected sales, revenue and waste, and dynamically adjust pricing decisions as inventory and business conditions change.
 
-## Run on a Mac
+## Architecture
 
-1. Double-click the ZIP in Finder. Move the extracted FreshPrice-Harbor folder to Downloads if it is elsewhere.
-2. Use Python 3.12 (3.11 and 3.13 also supported). If needed, install it from [python.org](https://www.python.org/downloads/macos/) or run `brew install python@3.12` if you use Homebrew. Open a new Terminal.
-3. Run these commands.
+<img width="1872" height="4700" alt="image" src="https://github.com/user-attachments/assets/681b43c7-45e4-410c-a694-a38858a8d332" />
+
+
+Run these commands.
 
 ```bash
 cd ~/Downloads/FreshPrice-Harbor
